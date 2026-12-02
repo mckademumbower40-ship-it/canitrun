@@ -524,6 +524,38 @@
       ]
     },
     {
+      "id": "olmicro-275m-base",
+      "name": "olmicro 275m base",
+      "family": "OLMo",
+      "vendor": "Ai2",
+      "params_b": 0.28,
+      "active_b": 0.28,
+      "kv_kb_per_token": 40,
+      "max_ctx": 65536,
+      "license": "apache-2.0",
+      "released": "2026-11",
+      "tags": [
+        "dense",
+        "auto-discovered"
+      ]
+    },
+    {
+      "id": "olmicro-2-7b-base",
+      "name": "olmicro 2.7b base",
+      "family": "OLMo",
+      "vendor": "Ai2",
+      "params_b": 2.69,
+      "active_b": 2.69,
+      "kv_kb_per_token": 120,
+      "max_ctx": 65536,
+      "license": "apache-2.0",
+      "released": "2026-11",
+      "tags": [
+        "dense",
+        "auto-discovered"
+      ]
+    },
+    {
       "id": "phi-4-14b",
       "name": "Phi-4 14B",
       "family": "Phi",

@@ -37,6 +37,8 @@
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/mistral-7b/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/mistral-small-24b/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/mixtral-8x7b/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/olmicro-275m-base/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/olmicro-2-7b-base/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/phi-4-14b/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/qwen2-5-0-5b/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/models/qwen3-embedding-0-6b/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -960,6 +962,60 @@
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/mixtral-8x7b-on-m4-max-48gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/mixtral-8x7b-on-m4-max-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/mixtral-8x7b-on-m4-max-128gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m1-8gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m1-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m1-pro-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m1-max-32gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m1-max-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m2-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m2-24gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m2-max-32gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m2-max-96gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m2-ultra-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m2-ultra-192gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m3-pro-18gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m3-max-36gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m3-max-128gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m3-ultra-96gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m3-ultra-256gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m3-ultra-512gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-24gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-32gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-pro-24gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-pro-48gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-pro-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-max-36gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-max-48gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-max-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-275m-base-on-m4-max-128gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m1-8gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m1-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m1-pro-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m1-max-32gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m1-max-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m2-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m2-24gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m2-max-32gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m2-max-96gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m2-ultra-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m2-ultra-192gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m3-pro-18gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m3-max-36gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m3-max-128gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m3-ultra-96gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m3-ultra-256gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m3-ultra-512gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-16gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-24gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-32gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-pro-24gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-pro-48gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-pro-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-max-36gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-max-48gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-max-64gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/olmicro-2-7b-base-on-m4-max-128gb/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/phi-4-14b-on-m1-8gb/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/phi-4-14b-on-m1-16gb/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://mckademumbower40-ship-it.github.io/canitrun/can/phi-4-14b-on-m1-pro-16gb/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
