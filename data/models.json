@@ -556,6 +556,22 @@
       ]
     },
     {
+      "id": "dr-tulu2-4b",
+      "name": "DR Tulu2 4B",
+      "family": "OLMo",
+      "vendor": "Ai2",
+      "params_b": 4.54,
+      "active_b": 4.54,
+      "kv_kb_per_token": 128,
+      "max_ctx": 131072,
+      "license": "apache-2.0",
+      "released": "2026-11",
+      "tags": [
+        "dense",
+        "auto-discovered"
+      ]
+    },
+    {
       "id": "phi-4-14b",
       "name": "Phi-4 14B",
       "family": "Phi",
